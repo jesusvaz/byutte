@@ -24,6 +24,9 @@
 .DS_Store
 *.pem
 
+# ignore all txt files
+*.txt
+
 # debug
 npm-debug.log*
 yarn-debug.log*
